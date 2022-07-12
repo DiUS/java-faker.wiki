@@ -1,3 +1,3 @@
 Welcome to the java-faker wiki!
 
-welcome2
+Hi DiUS, it's worth to make revision of access to the page.
